@@ -1,0 +1,27 @@
+# Secrets / local config
+.env
+sources.yaml
+llm.yaml
+
+# This bundle contains internal hostnames, VIPs, and a plaintext credential —
+# keep it local, never commit.
+bundle.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+lp-triage/
+
+# Launchpad credential cache (if ever created inside the repo)
+.launchpadlib/
+
+# Claude Code local session state
+.claude/
+
+briefs/
