@@ -1,0 +1,17 @@
+# Bug tracker URLs to search.
+# Copy to sources.yaml and list the projects relevant to your work.
+#
+# Supported URL formats:
+#   https://bugs.launchpad.net/<project>     — Launchpad project
+#   https://github.com/<org>/<repo>          — GitHub repository
+#   https://review.opendev.org/<project>     — Gerrit (opendev or any Gerrit instance)
+#
+# All Launchpad entries are searched together; same for GitHub and each Gerrit host.
+# GitHub requires GITHUB_TOKEN in .env.
+
+# Example: charmed-openstack watcher stack
+- https://bugs.launchpad.net/charm-watcher
+- https://bugs.launchpad.net/charm-watcher-dashboard
+- https://bugs.launchpad.net/watcher
+- https://review.opendev.org/openstack/charm-watcher
+- https://review.opendev.org/openstack/watcher

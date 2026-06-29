@@ -1,0 +1,10 @@
+# LLM configuration for bugtriage.
+# Copy to llm.yaml. The API key must be set in .env as OPENROUTER_API_KEY.
+
+# Full model list: https://openrouter.ai/models
+base_url: "https://openrouter.ai/api/v1"
+model: "anthropic/claude-sonnet-4.6"
+
+# Optional overrides:
+# temperature: 0.2
+# request_timeout_s: 60

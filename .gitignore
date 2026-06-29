@@ -3,9 +3,6 @@
 sources.yaml
 llm.yaml
 
-# This bundle contains internal hostnames, VIPs, and a plaintext credential —
-# keep it local, never commit.
-bundle.yaml
 
 # Python
 __pycache__/
